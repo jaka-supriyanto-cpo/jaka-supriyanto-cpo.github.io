@@ -107,6 +107,8 @@ h2{font-size:15px;font-weight:800;margin:0;padding:12px 0;border-top:5px solid c
 .used .tool{white-space:nowrap}
 .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:16px}
 .proj{display:flex;gap:16px;align-items:flex-start;padding:18px;background:#fffaf0;color:#2b1d14;border:3px solid #2b1d14;border-radius:18px;box-shadow:5px 5px 0 var(--orange);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.proj.other{border-style:dashed;background:transparent}
+.proj.other .plogo{font-size:34px;color:#2b1d14;background:var(--mustard)}
 .proj+.proj{box-shadow:5px 5px 0 var(--teal)}
 a.proj:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--orange);color:#2b1d14}
 .plogo{width:76px;height:76px;flex:none;border-radius:16px;border:2px solid #2b1d14;background:#fff;display:grid;place-items:center;overflow:hidden;font-weight:800;font-size:15px;color:#1f6f6b}
@@ -178,9 +180,11 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
 <body>
 <script>
 (()=>{
-const D={"Proyek": "Projects", "Kerja": "Work", "Tulisan": "Writing", "Main": "Play", "Kontak": "Contact", "Mobile engineer, dan CPO di SMKarier. Tinggal di Karawang.": "Mobile engineer and CPO at SMKarier. Based in Karawang, Indonesia.", "Saya bikin aplikasi Android sejak 2019, dan beberapa tahun terakhir lebih banyak di Flutter. Sekarang saya mengerjakan app klien di Akar Inti Teknologi, sekaligus memegang produk dan app mobile di SMKarier.": "I've been building Android apps since 2019, and in the last few years mostly with Flutter. Right now I work on client apps at Akar Inti Teknologi, and I also lead the product and the mobile app at SMKarier.", "sejak 2019": "since 2019", "kerja utama": "daily driver", "rilis": "releases", "awal karier": "early career", "Platform rekrutmen vokasi. Perusahaan memasang lowongan dan menerima pelamar lulusan SMK yang sudah diurutkan dengan skor kecocokan. BKK sekolah menyalurkan lowongan ke alumni dan memantau status kerja mereka. Pencari kerja melamar dan berlatih lewat web dan app Android. Saya memegang produknya dan membangun app mobile-nya.": "A vocational recruitment platform. Companies post jobs and receive applicants from vocational high schools, already ranked by a match score. School career centers pass jobs on to their alumni and keep track of where they work. Job seekers apply and practice through the web and the Android app. I lead the product and build the mobile app.", "Flutter · 2025 sampai sekarang · smkarier.co.id": "Flutter · 2025 to present · smkarier.co.id", "App Android untuk melaporkan pencemaran lingkungan ke pihak berwenang. App pertama yang saya bikin sendiri.": "An Android app for reporting environmental pollution to the authorities. The first app I built on my own.", "Android · 2018 · proyek pribadi": "Android · 2018 · personal project", "Sekarang": "Now", "SMKarier adalah platform rekrutmen vokasi yang menyambungkan HR perusahaan, BKK sekolah, dan lulusan SMK dalam satu jalur, dari lowongan dipasang sampai pelamar diterima. Saya menentukan apa yang dibangun dan urutannya, menjaga kualitas produknya, dan membangun sendiri app mobile-nya dengan Flutter.": "SMKarier is a vocational recruitment platform that connects company HR teams, school career centers, and vocational graduates in one flow, from the moment a job is posted until someone is hired. I decide what gets built and in what order, keep the product quality up, and build the mobile app myself in Flutter.", "App Flutter dan Kotlin untuk klien di perbankan, asuransi, dan retail. Kebanyakan pekerjaannya revamp UI dan arsitektur app yang sudah jalan, ditambah fitur native seperti liveness detection dan login biometrik.": "Flutter and Kotlin apps for clients in banking, insurance, and retail. Most of the work is revamping the UI and architecture of apps already in production, plus native features like liveness detection and biometric login.", "Proyeknya antara lain beberapa app mobile banking dan app layanan jaminan sosial. Di salah satu app perbankan (Okt 2024 sampai Mar 2025) saya menjadi PIC proyek mobile. Sekarang saya sedang memegang app retail F&B.": "Projects include several mobile banking apps and a social security services app. On one of the banking apps (Oct 2024 to Mar 2025) I was the mobile project lead. Right now I'm on a food and beverage retail app.", "CODE.ID, Software Engineer (Android)": "CODE.ID, Software Engineer (Android)", "App kasir restoran (POS) dan program rewards. Di sini saya banyak belajar Clean Architecture dan cara merawat codebase bareng tim.": "A restaurant point-of-sale app and a rewards program. This is where I learned a lot about Clean Architecture and keeping a codebase healthy as a team.", "Kerja pertama saya. App klien untuk rewards, berita, kesehatan, dan telemedisin. App telemedisinnya saya bangun dari nol sampai rilis. Di sini juga pertama kali saya pakai Flutter.": "My first job. Client apps for rewards, news, health, and telemedicine. I built the telemedicine app from scratch to release. It's also where I first used Flutter.", "Proyek pribadi": "Personal project", "Main sebentar": "Take a break", "Tangkap bug": "Catch the bugs", "Adu cupang": "Betta duel", "Bug berjatuhan ke akuarium. Arahkan robot cupang dengan mouse atau jari untuk memakannya sebelum sampai ke dasar. 30 detik, makin lama makin cepat.": "Bugs are falling into the tank. Steer the robot betta with your mouse or finger and eat them before they hit the bottom. 30 seconds, and it keeps getting faster.", "Waktu": "Time", "Dimakan": "Eaten", "Lolos": "Missed", "Terbaik": "Best", "Kamu": "You", "Lawan": "Fight", "Tercepat": "Fastest", "Robot cupang lagi lapar.": "The robot betta is hungry.", "Gerakkan mouse atau geser jari di akuarium, cupang akan mengejar.": "Move your mouse or drag your finger in the tank and the betta will follow.", "Mulai": "Start", "Robot cupangmu (sirip koral) lawan robot cupang biru. Gerakkan mouse atau jari untuk berenang, klik atau tap untuk menyeruduk. Lima kali kena, kalah.": "Your robot betta (coral fins) against the blue robot betta. Move your mouse or finger to swim, click or tap to charge. Five hits and you lose.", "Cupang biru menantang.": "The blue betta wants a fight.", "Saat lawan berhenti dan bergetar, dia mau menyeruduk. Menghindar, lalu balas dari samping.": "When it stops and shakes, it's about to charge. Dodge, then hit back from the side.", "Cerita harian saya ada di Instagram ":"Day-to-day stories on Instagram at ","Terbuka untuk kerja sama: proyek app mobile, konsultasi produk, atau sekadar ngobrol soal Flutter dan Android.": "Open to collaboration: mobile app projects, product consulting, or just a chat about Flutter and Android.", "Paling cepat lewat email atau": "Email is the quickest way to reach me, or", "Cerita harian saya ada di Instagram": "Day-to-day stories on Instagram at", "Musuh": "Rival", "Jaka Supriyanto,": "Jaka Supriyanto,", "Main lagi": "Play again", "Tanding lagi": "Rematch", "Balas dendam": "Revenge", "Pertandingan dijeda.": "Match paused.", "Mulai lagi kapan saja.": "Start again whenever you like.", "Kalah. Cupang biru lebih gesit.": "You lost. The blue betta was quicker.", "Rilis bersih, cupang kenyang.": "Clean release, happy betta.", "Cupang masih lapar. Coba lagi?": "The betta is still hungry. Try again?", "Rekor baru. Rilis bersih, cupang kenyang.": "New record. Clean release, happy betta.", "Rekor baru. Cupang masih lapar. Coba lagi?": "New record. The betta is still hungry. Try again?", "Rekor tercepat baru. Cupangmu juara akuarium.": "New fastest time. Your betta rules the tank.", "Cupangmu juara. Bisa lebih cepat?": "Your betta won. Can you do it faster?", "Tunggu dia menyeruduk, menghindar, lalu balas dari samping.": "Wait for it to charge, dodge, then hit back from the side.", "Dasar akuarium = rilis ke produksi": "Tank floor = shipped to production", "Robot ikan cupang berenang": "Robot betta fish swimming", "Pilih game": "Choose a game", "Akuarium game: robot cupang memakan bug": "Game tank: robot betta eating bugs", "Akuarium adu cupang: cupang koral melawan cupang biru": "Betta duel tank: coral betta against blue betta", "Logo PostLing": "PostLing logo", "Logo SMKarier": "SMKarier logo"};
+const D={"Petualangan robot cupang dari akuarium, lewat sungai, sampai ke laut lepas. Gerakkan mouse atau jari untuk berenang, klik atau tap untuk dash. Hindari kail, batu, dan ubur-ubur. Makan bug dan kumpulkan mutiara.": "A robot betta's journey from the aquarium, down the river, out to the open sea. Move your mouse or finger to swim, click or tap to dash. Avoid hooks, rocks, and jellyfish. Eat bugs and collect pearls.", "Tahap": "Stage", "Nyawa": "Lives", "Skor": "Score", "Robot cupang mau berpetualang.": "The robot betta is ready for an adventure.", "Tiga tahap: Akuarium, Sungai, dan Laut lepas. Keyboard juga bisa: panah untuk berenang, spasi untuk dash.": "Three stages: Aquarium, River, and Open sea. Keyboard works too: arrows to swim, space to dash.", "Mulai petualangan": "Start the adventure", "Game petualangan robot cupang": "Robot betta adventure game", "Tahap 1: Akuarium": "Stage 1: Aquarium", "Tahap 2: Sungai": "Stage 2: River", "Tahap 3: Laut lepas": "Stage 3: Open sea", "Rekor baru. Bisa lebih tinggi lagi?": "New record. Can you go higher?", "Petualangan selesai. Coba kumpulkan lebih banyak mutiara?": "Adventure complete. Can you collect more pearls?", "Klik atau tap untuk dash: cupang kebal sebentar dan bisa menembus rintangan.": "Click or tap to dash: the betta is briefly invincible and can pass through obstacles.", "Petualangan dijeda.": "Adventure paused.", "Proyek klien lainnya": "Other client projects", "App mobile banking, layanan jaminan sosial, retail F&B, asuransi, rewards, kasir restoran (POS), berita, kesehatan, dan telemedisin. Nama dan detailnya terikat perjanjian dengan klien, jadi tidak saya tampilkan di sini. Ceritanya bisa saya bagikan saat ngobrol langsung.": "Mobile banking, social security services, food and beverage retail, insurance, rewards, restaurant point of sale, news, health, and telemedicine apps. Names and details are covered by client agreements, so I don't show them here. Happy to talk through them in person.", "Flutter · Kotlin · Java · 2019 sampai sekarang": "Flutter · Kotlin · Java · 2019 to present", "Proyek": "Projects", "Kerja": "Work", "Tulisan": "Writing", "Main": "Play", "Kontak": "Contact", "Mobile engineer, dan CPO di SMKarier. Tinggal di Karawang.": "Mobile engineer and CPO at SMKarier. Based in Karawang, Indonesia.", "Saya bikin aplikasi Android sejak 2019, dan beberapa tahun terakhir lebih banyak di Flutter. Sekarang saya mengerjakan app klien di Akar Inti Teknologi, sekaligus memegang produk dan app mobile di SMKarier.": "I've been building Android apps since 2019, and in the last few years mostly with Flutter. Right now I work on client apps at Akar Inti Teknologi, and I also lead the product and the mobile app at SMKarier.", "sejak 2019": "since 2019", "kerja utama": "daily driver", "rilis": "releases", "awal karier": "early career", "Platform rekrutmen vokasi. Perusahaan memasang lowongan dan menerima pelamar lulusan SMK yang sudah diurutkan dengan skor kecocokan. BKK sekolah menyalurkan lowongan ke alumni dan memantau status kerja mereka. Pencari kerja melamar dan berlatih lewat web dan app Android. Saya memegang produknya dan membangun app mobile-nya.": "A vocational recruitment platform. Companies post jobs and receive applicants from vocational high schools, already ranked by a match score. School career centers pass jobs on to their alumni and keep track of where they work. Job seekers apply and practice through the web and the Android app. I lead the product and build the mobile app.", "Flutter · 2025 sampai sekarang · smkarier.co.id": "Flutter · 2025 to present · smkarier.co.id", "App Android untuk melaporkan pencemaran lingkungan ke pihak berwenang. App pertama yang saya bikin sendiri.": "An Android app for reporting environmental pollution to the authorities. The first app I built on my own.", "Android · 2018 · proyek pribadi": "Android · 2018 · personal project", "Sekarang": "Now", "SMKarier adalah platform rekrutmen vokasi yang menyambungkan HR perusahaan, BKK sekolah, dan lulusan SMK dalam satu jalur, dari lowongan dipasang sampai pelamar diterima. Saya menentukan apa yang dibangun dan urutannya, menjaga kualitas produknya, dan membangun sendiri app mobile-nya dengan Flutter.": "SMKarier is a vocational recruitment platform that connects company HR teams, school career centers, and vocational graduates in one flow, from the moment a job is posted until someone is hired. I decide what gets built and in what order, keep the product quality up, and build the mobile app myself in Flutter.", "App Flutter dan Kotlin untuk klien di perbankan, asuransi, dan retail. Kebanyakan pekerjaannya revamp UI dan arsitektur app yang sudah jalan, ditambah fitur native seperti liveness detection dan login biometrik.": "Flutter and Kotlin apps for clients in banking, insurance, and retail. Most of the work is revamping the UI and architecture of apps already in production, plus native features like liveness detection and biometric login.", "Proyeknya antara lain beberapa app mobile banking dan app layanan jaminan sosial. Di salah satu app perbankan (Okt 2024 sampai Mar 2025) saya menjadi PIC proyek mobile. Sekarang saya sedang memegang app retail F&B.": "Projects include several mobile banking apps and a social security services app. On one of the banking apps (Oct 2024 to Mar 2025) I was the mobile project lead. Right now I'm on a food and beverage retail app.", "CODE.ID, Software Engineer (Android)": "CODE.ID, Software Engineer (Android)", "App kasir restoran (POS) dan program rewards. Di sini saya banyak belajar Clean Architecture dan cara merawat codebase bareng tim.": "A restaurant point-of-sale app and a rewards program. This is where I learned a lot about Clean Architecture and keeping a codebase healthy as a team.", "Kerja pertama saya. App klien untuk rewards, berita, kesehatan, dan telemedisin. App telemedisinnya saya bangun dari nol sampai rilis. Di sini juga pertama kali saya pakai Flutter.": "My first job. Client apps for rewards, news, health, and telemedicine. I built the telemedicine app from scratch to release. It's also where I first used Flutter.", "Proyek pribadi": "Personal project", "Main sebentar": "Take a break", "Tangkap bug": "Catch the bugs", "Adu cupang": "Betta duel", "Bug berjatuhan ke akuarium. Arahkan robot cupang dengan mouse atau jari untuk memakannya sebelum sampai ke dasar. 30 detik, makin lama makin cepat.": "Bugs are falling into the tank. Steer the robot betta with your mouse or finger and eat them before they hit the bottom. 30 seconds, and it keeps getting faster.", "Waktu": "Time", "Dimakan": "Eaten", "Lolos": "Missed", "Terbaik": "Best", "Kamu": "You", "Lawan": "Fight", "Tercepat": "Fastest", "Robot cupang lagi lapar.": "The robot betta is hungry.", "Gerakkan mouse atau geser jari di akuarium, cupang akan mengejar.": "Move your mouse or drag your finger in the tank and the betta will follow.", "Mulai": "Start", "Robot cupangmu (sirip koral) lawan robot cupang biru. Gerakkan mouse atau jari untuk berenang, klik atau tap untuk menyeruduk. Lima kali kena, kalah.": "Your robot betta (coral fins) against the blue robot betta. Move your mouse or finger to swim, click or tap to charge. Five hits and you lose.", "Cupang biru menantang.": "The blue betta wants a fight.", "Saat lawan berhenti dan bergetar, dia mau menyeruduk. Menghindar, lalu balas dari samping.": "When it stops and shakes, it's about to charge. Dodge, then hit back from the side.", "Cerita harian saya ada di Instagram ":"Day-to-day stories on Instagram at ","Terbuka untuk kerja sama: proyek app mobile, konsultasi produk, atau sekadar ngobrol soal Flutter dan Android.": "Open to collaboration: mobile app projects, product consulting, or just a chat about Flutter and Android.", "Paling cepat lewat email atau": "Email is the quickest way to reach me, or", "Cerita harian saya ada di Instagram": "Day-to-day stories on Instagram at", "Musuh": "Rival", "Jaka Supriyanto,": "Jaka Supriyanto,", "Main lagi": "Play again", "Tanding lagi": "Rematch", "Balas dendam": "Revenge", "Pertandingan dijeda.": "Match paused.", "Mulai lagi kapan saja.": "Start again whenever you like.", "Kalah. Cupang biru lebih gesit.": "You lost. The blue betta was quicker.", "Rilis bersih, cupang kenyang.": "Clean release, happy betta.", "Cupang masih lapar. Coba lagi?": "The betta is still hungry. Try again?", "Rekor baru. Rilis bersih, cupang kenyang.": "New record. Clean release, happy betta.", "Rekor baru. Cupang masih lapar. Coba lagi?": "New record. The betta is still hungry. Try again?", "Rekor tercepat baru. Cupangmu juara akuarium.": "New fastest time. Your betta rules the tank.", "Cupangmu juara. Bisa lebih cepat?": "Your betta won. Can you do it faster?", "Tunggu dia menyeruduk, menghindar, lalu balas dari samping.": "Wait for it to charge, dodge, then hit back from the side.", "Dasar akuarium = rilis ke produksi": "Tank floor = shipped to production", "Robot ikan cupang berenang": "Robot betta fish swimming", "Pilih game": "Choose a game", "Akuarium game: robot cupang memakan bug": "Game tank: robot betta eating bugs", "Akuarium adu cupang: cupang koral melawan cupang biru": "Betta duel tank: coral betta against blue betta", "Logo PostLing": "PostLing logo", "Logo SMKarier": "SMKarier logo"};
 const R={};for(const k in D)R[D[k]]=k;
 const P=[
+ [/^Sampai di laut lepas! Skor (\d+)\.$/,"Made it to the open sea! Score $1.",/^Made it to the open sea! Score (\d+)\.$/,"Sampai di laut lepas! Skor $1."],
+ [/^Tersangkut di tahap (\d+)\. Skor (\d+)\.$/,"Caught at stage $1. Score $2.",/^Caught at stage (\d+)\. Score (\d+)\.$/,"Tersangkut di tahap $1. Skor $2."],
  [/^(\d+) bug dimakan, (\d+) lolos ke produksi\.$/,"$1 bugs eaten, $2 reached production.",/^(\d+) bugs eaten, (\d+) reached production\.$/,"$1 bug dimakan, $2 lolos ke produksi."],
  [/^Menang dalam (\d+),(\d) dtk\.$/,"You won in $1.$2 s.",/^You won in (\d+)\.(\d) s\.$/,"Menang dalam $1,$2 dtk."],
  [/^(\d+),(\d) dtk$/,"$1.$2 s",/^(\d+)\.(\d) s$/,"$1,$2 dtk"]
@@ -312,6 +316,10 @@ document.readyState==="loading"?document.addEventListener("DOMContentLoaded",sta
     <div class="plogo wide"><img src="smkarier-logo.svg" alt="Logo SMKarier" onerror="this.replaceWith(document.createTextNode('SMKarier'))"></div>
     <div><h3>SMKarier</h3><p>Platform rekrutmen vokasi. Perusahaan memasang lowongan dan menerima pelamar lulusan SMK yang sudah diurutkan dengan skor kecocokan. BKK sekolah menyalurkan lowongan ke alumni dan memantau status kerja mereka. Pencari kerja melamar dan berlatih lewat web dan app Android. Saya memegang produknya dan membangun app mobile-nya.</p><div class="meta">Flutter · 2025 sampai sekarang · smkarier.co.id</div></div>
    </a>
+   <div class="proj other">
+    <div class="plogo" aria-hidden="true">+</div>
+    <div><h3>Proyek klien lainnya</h3><p>App mobile banking, layanan jaminan sosial, retail F&amp;B, asuransi, rewards, kasir restoran (POS), berita, kesehatan, dan telemedisin. Nama dan detailnya terikat perjanjian dengan klien, jadi tidak saya tampilkan di sini. Ceritanya bisa saya bagikan saat ngobrol langsung.</p><div class="meta">Flutter · Kotlin · Java · 2019 sampai sekarang</div></div>
+   </div>
   </div>
  </section>
 
@@ -370,37 +378,17 @@ document.readyState==="loading"?document.addEventListener("DOMContentLoaded",sta
 <div class="band deep"><div class="in">
  <section id="main" class="game">
   <h2>Main sebentar</h2>
-  <div class="picker" role="tablist" aria-label="Pilih game">
-   <button type="button" role="tab" id="tab-bug" aria-controls="g-bug" aria-selected="true" data-g="bug">Tangkap bug</button>
-   <button type="button" role="tab" id="tab-adu" aria-controls="g-adu" aria-selected="false" data-g="adu">Adu cupang</button>
-  </div>
-  <div id="g-bug" role="tabpanel" aria-labelledby="tab-bug">
   <div class="ghead">
-   <p>Bug berjatuhan ke akuarium. Arahkan robot cupang dengan mouse atau jari untuk memakannya sebelum sampai ke dasar. 30 detik, makin lama makin cepat.</p>
-   <div class="stats"><span>Waktu <b id="gT">30</b></span><span>Dimakan <b id="gS">0</b></span><span>Lolos <b id="gL">0</b></span><span>Terbaik <b id="gB">0</b></span></div>
+   <p>Petualangan robot cupang dari akuarium, lewat sungai, sampai ke laut lepas. Gerakkan mouse atau jari untuk berenang, klik atau tap untuk dash. Hindari kail, batu, dan ubur-ubur. Makan bug dan kumpulkan mutiara.</p>
+   <div class="stats"><span>Tahap <b id="aS">1/3</b></span><span>Nyawa <b id="aL">♥♥♥</b></span><span>Skor <b id="aP">0</b></span><span>Terbaik <b id="aB">0</b></span></div>
   </div>
   <div class="board" id="board">
-   <canvas id="cv" aria-label="Akuarium game: robot cupang memakan bug"></canvas>
+   <canvas id="cv" aria-label="Game petualangan robot cupang"></canvas>
    <div class="over" id="over">
-    <p id="msg">Robot cupang lagi lapar.</p>
-    <small id="sub">Gerakkan mouse atau geser jari di akuarium, cupang akan mengejar.</small>
-    <button id="go" type="button">Mulai</button>
+    <p id="msg">Robot cupang mau berpetualang.</p>
+    <small id="sub">Tiga tahap: Akuarium, Sungai, dan Laut lepas. Keyboard juga bisa: panah untuk berenang, spasi untuk dash.</small>
+    <button id="go" type="button">Mulai petualangan</button>
    </div>
-  </div>
-  </div>
-  <div id="g-adu" role="tabpanel" aria-labelledby="tab-adu" hidden>
-  <div class="ghead">
-   <p>Robot cupangmu (sirip koral) lawan robot cupang biru. Gerakkan mouse atau jari untuk berenang, klik atau tap untuk menyeruduk. Lima kali kena, kalah.</p>
-   <div class="stats"><span>Waktu <b id="dT">0</b></span><span>Kamu <b id="dP">5</b></span><span>Musuh <b id="dR">5</b></span><span>Tercepat <b id="dB">–</b></span></div>
-  </div>
-  <div class="board" id="duel">
-   <canvas id="dcv" aria-label="Akuarium adu cupang: cupang koral melawan cupang biru"></canvas>
-   <div class="over" id="dover">
-    <p id="dmsg">Cupang biru menantang.</p>
-    <small id="dsub">Saat lawan berhenti dan bergetar, dia mau menyeruduk. Menghindar, lalu balas dari samping.</small>
-    <button id="dgo" type="button">Lawan</button>
-   </div>
-  </div>
   </div>
  </section>
 </div></div>
@@ -424,185 +412,161 @@ const $=id=>document.getElementById(id);
 const tpl=$("bettaTpl").content.querySelector("svg");
 /* hero fish: reuse the template's inner parts */
 $("heroFish").innerHTML=tpl.innerHTML.replace(/id="f([FBL])"/g,'id="h$1"').replace(/url\(#f([FBL])\)/g,"url(#h$1)");
-/* game fish image: static copy without animation classes */
 const fishImg=new Image();let fishReady=false;
 fishImg.onload=()=>{fishReady=true;if(!running)draw(performance.now())};
 fishImg.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(new XMLSerializer().serializeToString(tpl));
 
 const board=$("board"),cv=$("cv"),ctx=cv.getContext("2d"),over=$("over"),msg=$("msg"),sub=$("sub"),go=$("go");
-const DUR=30;let W=0,H=0,bugs=[],pops=[],bubbles=[],t0=0,last=0,spawnAt=0,score=0,lost=0,running=false,raf=0;
-const fish={x:0,y:0,tx:0,ty:0,face:1,tilt:0};
-let best=0;try{best=+localStorage.getItem("bugBest2")||0}catch(e){}
-$("gB").textContent=best;
-const col=()=>{const r=getComputedStyle(document.documentElement);return{ink:getComputedStyle(board).color,acc:r.getPropertyValue("--acc").trim()||"#c9512f",sand:r.getPropertyValue("--sand").trim()||"#efe3cf"}};
-let C=col();
-const fw=()=>W<520?96:128;
-const floorY=()=>H-30;
-const size=()=>{const d=Math.min(window.devicePixelRatio||1,2);W=board.clientWidth;H=board.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);C=col();if(!fish.x){fish.x=fish.tx=W*.5;fish.y=fish.ty=H*.45}if(!running)draw(performance.now())};
-const ro=new ResizeObserver(size);ro.observe(board);
+const STAGES=[
+ {name:"Akuarium",len:2600,speed:150,top:"#d7f0ea",bot:"#a8d8cf",weed:"#5fa894",haz:["rock","hook"],gap:[520,820]},
+ {name:"Sungai",len:3000,speed:185,top:"#dcebc8",bot:"#9cc69a",weed:"#4f8a5c",haz:["rock","hook","rock"],gap:[440,720]},
+ {name:"Laut lepas",len:3400,speed:220,top:"#bfe0ee",bot:"#4f8fb6",weed:"#2f6f8f",haz:["jelly","hook","rock","jelly"],gap:[380,640]}
+];
+const HEARTS=3;
+let W=0,H=0,running=false,raf=0,last=0,mode="idle";
+let stage=0,dist=0,sDist=0,score=0,lives=HEARTS,nextHaz=0,nextPick=0,banner=0,inv=0,dashT=0,dashCd=0;
+let items=[],pops=[],bubbles=[],scroll=0;
+const fish={x:0,y:0,ty:0,tx:0,tilt:0};
+let best=0;try{best=+localStorage.getItem("advBest")||0}catch(e){}
+const fw=()=>W<520?84:110;
+const floorY=()=>H-26;
+const hearts=n=>"♥".repeat(Math.max(0,n))+"♡".repeat(Math.max(0,HEARTS-n));
+const hud=()=>{$("aS").textContent=(stage+1)+"/"+STAGES.length;$("aL").textContent=hearts(lives);$("aP").textContent=score;$("aB").textContent=best};
+hud();
+const size=()=>{const d=Math.min(window.devicePixelRatio||1,2);W=board.clientWidth;H=board.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);if(!fish.x){fish.x=fish.tx=W*.28;fish.y=fish.ty=H*.45}if(!running)draw(performance.now())};
+new ResizeObserver(size).observe(board);
 
-function spawn(el){const r=W<520?11:13;bugs.push({x:r+20+Math.random()*(W-2*r-40),y:-r,r,v:(26+el*2.6)*(0.8+Math.random()*0.5),ph:Math.random()*6})}
-function bug(b,t){
- const a=Math.sin(t/90+b.ph)*0.5;ctx.save();ctx.translate(b.x+Math.sin(t/400+b.ph)*6,b.y);ctx.rotate(Math.sin(t/500+b.ph)*.3);
- ctx.strokeStyle="#111";ctx.lineWidth=1.8;ctx.lineCap="round";
- for(let i=-1;i<=1;i++)for(const s of[-1,1]){ctx.beginPath();ctx.moveTo(0,i*b.r*.35);ctx.lineTo(s*b.r*1.05,i*b.r*.45+s*a*b.r*.35*(i===0?-1:1));ctx.stroke()}
- ctx.fillStyle="#111";ctx.beginPath();ctx.ellipse(0,0,b.r*.62,b.r*.8,0,0,7);ctx.fill();
- ctx.beginPath();ctx.arc(0,b.r*.78,b.r*.38,0,7);ctx.fill();
- ctx.strokeStyle="rgba(255,255,255,.7)";ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(0,-b.r*.75);ctx.lineTo(0,b.r*.55);ctx.stroke();
- ctx.restore()}
-function drawFish(t){
- if(!fishReady)return;const w=fw(),h=w*2/3,sq=1+Math.sin(t/160)*.03;
- ctx.save();ctx.translate(fish.x,fish.y+Math.sin(t/420)*3);ctx.scale(fish.face,1);ctx.rotate(fish.tilt);ctx.scale(1,sq);
- ctx.drawImage(fishImg,-w/2,-h/2,w,h);ctx.restore()}
-function draw(t){
- ctx.clearRect(0,0,W,H);
- const fy=floorY();
- ctx.fillStyle=C.sand;ctx.beginPath();ctx.moveTo(0,fy+6);for(let x=0;x<=W;x+=40)ctx.lineTo(x,fy+4+Math.sin(x*.05)*3);ctx.lineTo(W,H);ctx.lineTo(0,H);ctx.fill();
- ctx.fillStyle=C.acc;ctx.fillRect(0,fy,W,2);
- ctx.font="600 13px Rubik,system-ui,sans-serif";ctx.fillStyle=C.acc;ctx.textBaseline="top";ctx.fillText(T("Dasar akuarium = rilis ke produksi"),12,fy+8);
- ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=1.4;
- for(const b of bubbles){ctx.globalAlpha=Math.max(0,Math.min(1,b.y/H*1.4));ctx.beginPath();ctx.arc(b.x+Math.sin(b.y/20)*3,b.y,b.r,0,7);ctx.stroke()}
- ctx.globalAlpha=1;
- for(const p of pops){const k=Math.min(1,(t-p.t)/450);ctx.globalAlpha=1-k;ctx.strokeStyle=C.acc;ctx.lineWidth=2;ctx.beginPath();ctx.arc(p.x,p.y,6+k*22,0,7);ctx.stroke();ctx.fillStyle=C.acc;ctx.font="700 15px Rubik,system-ui,sans-serif";ctx.fillText("+1",p.x+10,p.y-18-k*14)}
- ctx.globalAlpha=1;
- for(const b of bugs)bug(b,t);
- drawFish(t)}
-function moveFish(dt){
- const dx=fish.tx-fish.x,dy=fish.ty-fish.y,d=Math.hypot(dx,dy),sp=340;
- if(d>1){const st=Math.min(d,sp*dt);fish.x+=dx/d*st;fish.y+=dy/d*st}
- if(Math.abs(dx)>8)fish.face=dx>0?1:-1;
- const want=d>4?Math.max(-.35,Math.min(.35,dy/(Math.abs(dx)+60)))*fish.face:0;fish.tilt+=(want-fish.tilt)*Math.min(1,dt*6);
- const w=fw();fish.x=Math.max(w*.4,Math.min(W-w*.4,fish.x));fish.y=Math.max(w*.25,Math.min(floorY()-w*.25,fish.y))}
-function tickBubbles(dt){if(Math.random()<dt*2.2)bubbles.push({x:Math.random()*W,y:H-20,r:1.5+Math.random()*3,v:30+Math.random()*40});for(const b of bubbles)b.y-=b.v*dt;bubbles=bubbles.filter(b=>b.y>-10)}
-function tick(t){
- const dt=Math.min(.05,(t-last)/1000);last=t;const el=(t-t0)/1000,left=Math.max(0,DUR-el);
- $("gT").textContent=Math.ceil(left);
- if(t>=spawnAt){spawn(el);spawnAt=t+Math.max(380,1150-el*25)*(0.7+Math.random()*0.6)}
- moveFish(dt);tickBubbles(dt);
- for(const b of bugs)b.y+=b.v*dt;
- const w=fw(),mx=fish.x+fish.face*w*.36,my=fish.y+w*.02;
- bugs=bugs.filter(b=>{if(Math.hypot(b.x-mx,b.y-my)<b.r+w*.2){score++;pops.push({x:b.x,y:b.y,t});return false}return true});
- $("gS").textContent=score;
- const fy=floorY(),n=bugs.length;bugs=bugs.filter(b=>b.y<fy);lost+=n-bugs.length;$("gL").textContent=lost;
- pops=pops.filter(p=>t-p.t<450);
- draw(t);
- if(left<=0)return end();
- raf=requestAnimationFrame(tick)}
-/* idle loop so the tank lives before and after a round */
-let idleRaf=0,idleLast=0;
-let seen=true;new IntersectionObserver(es=>{seen=es[0].isIntersecting}).observe(board);
-function idle(t){if(running)return;if(!seen){idleLast=t;idleRaf=requestAnimationFrame(idle);return}const dt=Math.min(.05,(t-(idleLast||t))/1000);idleLast=t;fish.tx=W*.5+Math.sin(t/2200)*W*.25;fish.ty=H*.42+Math.sin(t/1500)*H*.12;moveFish(dt);tickBubbles(dt);draw(t);idleRaf=requestAnimationFrame(idle)}
-const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-if(!reduce)idleRaf=requestAnimationFrame(idle);
-function start(){C=col();bugs=[];pops=[];score=0;lost=0;$("gS").textContent=0;$("gL").textContent=0;running=true;board.classList.add("play");cancelAnimationFrame(idleRaf);over.hidden=true;t0=last=performance.now();spawnAt=t0+400;fish.tx=fish.x;fish.ty=fish.y;raf=requestAnimationFrame(tick)}
-function end(){
- running=false;board.classList.remove("play");cancelAnimationFrame(raf);bugs=[];pops=[];
- let note="";if(score>best){best=score;$("gB").textContent=best;note="Rekor baru. ";try{localStorage.setItem("bugBest2",best)}catch(e){}}
- msg.textContent=T(`${score} bug dimakan, ${lost} lolos ke produksi.`);
- sub.textContent=T(note+(lost===0&&score>0?"Rilis bersih, cupang kenyang.":"Cupang masih lapar. Coba lagi?"));
- go.textContent="Main lagi";over.hidden=false;go.focus({preventScroll:true});
- idleLast=0;if(!reduce)idleRaf=requestAnimationFrame(idle)}
-const aim=e=>{if(!running)return;const r=cv.getBoundingClientRect();fish.tx=e.clientX-r.left;fish.ty=e.clientY-r.top};
-cv.addEventListener("pointermove",aim);cv.addEventListener("pointerdown",aim);
-go.addEventListener("click",start);
-document.addEventListener("visibilitychange",()=>{if(document.hidden&&running)end()});
-document.addEventListener("gamepause",()=>{if(running)end()});
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const lerp=(a,b,k)=>a+(b-a)*k;
+const mix=(c1,c2,k)=>{const p=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));const a=p(c1),b=p(c2);return"rgb("+a.map((v,i)=>Math.round(lerp(v,b[i],k))).join(",")+")"};
+
+function spawnHazard(){
+ const S=STAGES[stage],k=S.haz[Math.floor(Math.random()*S.haz.length)],x=W+60,fy=floorY();
+ if(k==="rock"){const h=rnd(H*.16,H*(stage?.38:.3)),w=rnd(70,130);items.push({k,x,w,h})}
+ else if(k==="hook"){items.push({k,x,y:rnd(H*.18,H*(stage?.55:.45))})}
+ else{items.push({k,x,base:rnd(H*.25,fy-H*.25),ph:Math.random()*6,r:W<520?16:19})}
 }
-</script>
-<script>
-{
-const $=id=>document.getElementById(id);
-const src=new XMLSerializer().serializeToString($("bettaTpl").content.querySelector("svg"));
-const mk=s=>{const i=new Image();i.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(s);return i};
-const meImg=mk(src);
-const rvImg=mk(src.replace(/#f7a98d/g,"#a9cdf2").replace(/#d9603f/g,"#2f6fb0").replace(/#93301b/g,"#163d69").replace(/#f08a68/g,"#6fb0f0").replace(/#ffd3c4/g,"#d3e6fb"));
-const board=$("duel"),cv=$("dcv"),ctx=cv.getContext("2d"),over=$("dover"),msg=$("dmsg"),sub=$("dsub"),go=$("dgo");
-const HP=5,BLUE="#2f6fb0";let W=0,H=0,running=false,raf=0,last=0,t0=0,bubbles=[],fx=[];
-const mkFish=(img,face)=>({img,x:0,y:0,tx:0,ty:0,vx:0,vy:0,kx:0,ky:0,face,tilt:0,hp:HP,dash:0,cd:0,inv:0,wind:0,orbit:0});
-const P=mkFish(meImg,1),R=mkFish(rvImg,-1);
-[meImg,rvImg].forEach(i=>i.addEventListener("load",()=>{if(!running)draw(performance.now())}));
-let best=0;try{best=+localStorage.getItem("duelBest")||0}catch(e){}
-const fmt=s=>s.toFixed(1).replace(".",",")+" dtk";
-$("dB").textContent=best?fmt(best):"–";
-const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-const fw=()=>W<520?88:116;
-const floorY=()=>H-24;
-const C={};const col=()=>{const r=getComputedStyle(document.documentElement);C.acc=r.getPropertyValue("--acc").trim()||"#c9512f";C.sand=r.getPropertyValue("--sand").trim()||"#efe3cf"};
-let placed=false;
-function place(){P.x=P.tx=W*.25;P.y=P.ty=H*.5;P.face=1;R.x=R.tx=W*.75;R.y=R.ty=H*.45;R.face=-1}
-const size=()=>{const d=Math.min(window.devicePixelRatio||1,2);W=board.clientWidth;H=board.clientHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);col();if(!placed&&W>0){place();placed=true}if(!running)draw(performance.now())};
-const dro=new ResizeObserver(size);dro.observe(board);
-function steer(f,dt,speed){
- if(f.dash>0){f.x+=f.vx*dt;f.y+=f.vy*dt;f.dash-=dt;if(Math.abs(f.vx)>1)f.face=f.vx>0?1:-1}
- else{const dx=f.tx-f.x,dy=f.ty-f.y,d=Math.hypot(dx,dy);if(d>1){const st=Math.min(d,speed*dt);f.x+=dx/d*st;f.y+=dy/d*st}if(Math.abs(dx)>8)f.face=dx>0?1:-1}
- if(f.kx||f.ky){f.x+=f.kx*dt;f.y+=f.ky*dt;const k=Math.pow(.02,dt);f.kx*=k;f.ky*=k;if(Math.abs(f.kx)+Math.abs(f.ky)<5)f.kx=f.ky=0}
- const w=fw();f.x=clamp(f.x,w*.4,W-w*.4);f.y=clamp(f.y,w*.3,floorY()-w*.3);
- const want=f.dash>0?clamp(f.vy/(Math.abs(f.vx)+80),-.5,.5)*f.face:0;f.tilt+=(want-f.tilt)*Math.min(1,dt*8);
- f.cd=Math.max(0,f.cd-dt);f.inv=Math.max(0,f.inv-dt)}
-function dashTo(f,x,y,sp,dur){const dx=x-f.x,dy=y-f.y,d=Math.hypot(dx,dy)||1;f.vx=dx/d*sp;f.vy=dy/d*sp;f.dash=dur;f.face=dx>=0?1:-1}
-function hit(a,b,t){
- if(a.dash<=0||b.inv>0)return;const w=fw(),mx=a.x+a.face*w*.36,my=a.y;
- if(Math.hypot(mx-b.x,my-b.y)<w*.34){b.hp=Math.max(0,b.hp-1);b.inv=.7;a.dash=0;const d=Math.hypot(b.x-a.x,b.y-a.y)||1;b.kx=(b.x-a.x)/d*460;b.ky=(b.y-a.y)/d*460;fx.push({x:mx,y:my,t,c:a===P?C.acc:BLUE});hud()}}
-function hud(){$("dP").textContent=P.hp;$("dR").textContent=R.hp}
-function ai(dt){
- const ag=1+(HP-R.hp)*.12;
- if(R.wind>0){R.wind-=dt;R.tx=R.x;R.ty=R.y;if(R.wind<=0){dashTo(R,P.x,P.y,560*ag,.34);R.cd=(1.3+Math.random()*1.1)/ag}}
- else if(R.dash<=0){R.orbit+=dt*.9;const rr=Math.min(W,H)*.34;R.tx=P.x+Math.cos(R.orbit)*rr;R.ty=P.y+Math.sin(R.orbit)*rr*.6;if(R.cd<=0)R.wind=.45}
- return ag}
-function drawFish(f,t,blink){
- if(!f.img.complete||!f.img.naturalWidth)return;if(f.inv>0&&Math.floor(t/80)%2)return;
- const w=fw(),h=w*2/3,sq=1+Math.sin(t/150+(f===R?1:0))*.03,shake=f.wind>0?Math.sin(t/18)*2.5:0;
- ctx.save();ctx.translate(f.x+shake,f.y+Math.sin(t/430)*3);ctx.scale(f.face,1);ctx.rotate(f.tilt);ctx.scale(1,sq);ctx.drawImage(f.img,-w/2,-h/2,w,h);ctx.restore();
- const c=f===P?C.acc:BLUE;for(let i=0;i<HP;i++){ctx.beginPath();ctx.arc(f.x-(HP-1)*6+i*12,f.y-h*.62,4,0,7);if(i<f.hp){ctx.fillStyle=c;ctx.fill()}else{ctx.strokeStyle=c;ctx.lineWidth=1.4;ctx.stroke()}}
- if(f.wind>0){ctx.fillStyle=BLUE;ctx.font="800 20px Rubik,system-ui,sans-serif";ctx.textAlign="center";ctx.fillText("!",f.x,f.y-h*.75);ctx.textAlign="start"}}
+function spawnPick(){
+ if(Math.random()<.3+stage*.08){items.push({k:"bug",x:W+40,y:rnd(H*.15,floorY()-40),ph:Math.random()*6,r:W<520?10:12});return}
+ const n=3+Math.floor(Math.random()*3),y0=rnd(H*.2,floorY()-H*.2),amp=rnd(10,40);
+ for(let i=0;i<n;i++)items.push({k:"pearl",x:W+40+i*34,y:y0+Math.sin(i*.9)*amp,r:7})
+}
+
+/* ---------- drawing ---------- */
+function bg(t){
+ const S=STAGES[stage],N=STAGES[Math.min(stage+1,STAGES.length-1)];
+ const k=mode==="play"?Math.max(0,(sDist-(S.len-500))/500):0;
+ const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,mix(S.top,N.top,k));g.addColorStop(1,mix(S.bot,N.bot,k));
+ ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ /* light rays */
+ ctx.fillStyle="rgba(255,255,255,.12)";
+ for(let i=0;i<4;i++){const x=((i*W/3.2-scroll*.08)%(W+200)+W+200)%(W+200)-100;ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x+60,0);ctx.lineTo(x+150,H);ctx.lineTo(x+70,H);ctx.fill()}
+ /* far weeds (parallax) */
+ const fy=floorY();ctx.fillStyle=mix(S.weed,S.bot,.45);
+ for(let i=0;i<9;i++){const sp=150,x=((i*sp-scroll*.35)%(9*sp)+9*sp)%(9*sp)-40,h=40+(i*37%60);ctx.beginPath();ctx.moveTo(x,fy);ctx.quadraticCurveTo(x+12+Math.sin(t/900+i)*6,fy-h*.6,x+6,fy-h);ctx.quadraticCurveTo(x+22,fy-h*.5,x+18,fy);ctx.fill()}
+ /* bubbles */
+ ctx.strokeStyle="rgba(255,255,255,.8)";ctx.lineWidth=1.3;
+ for(const b of bubbles){ctx.beginPath();ctx.arc(b.x+Math.sin(b.y/18)*3,b.y,b.r,0,7);ctx.stroke()}
+ /* sand */
+ ctx.fillStyle="#efdcb4";ctx.beginPath();ctx.moveTo(0,fy);for(let x=0;x<=W+20;x+=20)ctx.lineTo(x,fy+Math.sin((x+scroll)*.03)*3);ctx.lineTo(W,H);ctx.lineTo(0,H);ctx.fill();
+ ctx.fillStyle="rgba(43,29,20,.18)";for(let i=0;i<24;i++){const x=((i*53-scroll)%(W+60)+W+60)%(W+60)-30;ctx.fillRect(x,fy+8+(i*7%12),3,2)}
+}
+function rock(o){const fy=floorY();ctx.fillStyle=stage===2?"#c9705a":"#8a7d72";ctx.strokeStyle="#2b1d14";ctx.lineWidth=3;
+ ctx.beginPath();ctx.moveTo(o.x-o.w/2,fy+4);ctx.bezierCurveTo(o.x-o.w/2,fy-o.h*.7,o.x-o.w*.2,fy-o.h,o.x,fy-o.h);ctx.bezierCurveTo(o.x+o.w*.25,fy-o.h,o.x+o.w/2,fy-o.h*.6,o.x+o.w/2,fy+4);ctx.closePath();ctx.fill();ctx.stroke();
+ if(stage===2){ctx.fillStyle="rgba(255,255,255,.35)";for(let i=0;i<4;i++){ctx.beginPath();ctx.arc(o.x-o.w*.2+i*o.w*.13,fy-o.h*.45+(i%2)*10,3,0,7);ctx.fill()}}
+ else{ctx.fillStyle="rgba(255,255,255,.18)";ctx.beginPath();ctx.ellipse(o.x-o.w*.15,fy-o.h*.6,o.w*.12,o.h*.12,-.5,0,7);ctx.fill()}}
+function hook(o,t){const sw=Math.sin(t/700+o.x*.01)*4,x=o.x+sw;ctx.strokeStyle="rgba(43,29,20,.55)";ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(o.x,0);ctx.lineTo(x,o.y);ctx.stroke();
+ ctx.strokeStyle="#4a4a4a";ctx.lineWidth=3.5;ctx.lineCap="round";ctx.beginPath();ctx.moveTo(x,o.y-14);ctx.lineTo(x,o.y+8);ctx.arc(x-8,o.y+8,8,0,Math.PI*.95);ctx.stroke();
+ ctx.fillStyle="#d9622b";ctx.beginPath();ctx.moveTo(x-16,o.y+6);ctx.lineTo(x-18,o.y-2);ctx.lineTo(x-13,o.y+3);ctx.fill();
+ ctx.fillStyle="#e8a93a";ctx.beginPath();ctx.arc(x,o.y-18,5,0,7);ctx.fill();ctx.strokeStyle="#2b1d14";ctx.lineWidth=1.5;ctx.stroke();o.hx=x}
+function jelly(o,t){const y=o.base+Math.sin(t/600+o.ph)*28;o.y=y;const r=o.r;
+ ctx.strokeStyle="rgba(217,98,43,.7)";ctx.lineWidth=2;for(let i=-2;i<=2;i++){ctx.beginPath();ctx.moveTo(o.x+i*r*.35,y);for(let j=1;j<=4;j++)ctx.lineTo(o.x+i*r*.35+Math.sin(t/200+j+i)*4,y+j*r*.45);ctx.stroke()}
+ ctx.fillStyle="#f29a8a";ctx.strokeStyle="#2b1d14";ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(o.x,y,r,Math.PI,0);ctx.quadraticCurveTo(o.x,y+r*.35,o.x-r,y);ctx.fill();ctx.stroke();
+ ctx.fillStyle="rgba(255,255,255,.5)";ctx.beginPath();ctx.ellipse(o.x-r*.35,y-r*.5,r*.18,r*.1,-.6,0,7);ctx.fill()}
+function pearl(o,t){const y=o.y+Math.sin(t/400+o.x*.05)*3;ctx.fillStyle="#fffaf0";ctx.strokeStyle="#c9a24a";ctx.lineWidth=2;ctx.beginPath();ctx.arc(o.x,y,o.r,0,7);ctx.fill();ctx.stroke();ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(o.x-2.5,y-2.5,2.2,0,7);ctx.fill()}
+function bug(o,t){const a=Math.sin(t/90+o.ph)*0.5,r=o.r,y=o.y+Math.sin(t/350+o.ph)*8;o.cy=y;ctx.save();ctx.translate(o.x,y);ctx.rotate(-Math.PI/2);
+ ctx.strokeStyle="#111";ctx.lineWidth=1.8;ctx.lineCap="round";for(let i=-1;i<=1;i++)for(const s of[-1,1]){ctx.beginPath();ctx.moveTo(0,i*r*.35);ctx.lineTo(s*r*1.05,i*r*.45+s*a*r*.35*(i===0?-1:1));ctx.stroke()}
+ ctx.fillStyle="#111";ctx.beginPath();ctx.ellipse(0,0,r*.62,r*.8,0,0,7);ctx.fill();ctx.beginPath();ctx.arc(0,r*.78,r*.38,0,7);ctx.fill();ctx.restore()}
+function drawFish(t){if(!fishReady)return;if(inv>0&&Math.floor(t/90)%2)return;const w=fw(),h=w*2/3;
+ if(dashT>0){ctx.fillStyle="rgba(255,255,255,.45)";for(let i=1;i<=3;i++){ctx.globalAlpha=.25/i;ctx.drawImage(fishImg,fish.x-w/2-i*18,fish.y-h/2,w,h)}ctx.globalAlpha=1}
+ ctx.save();ctx.translate(fish.x,fish.y+Math.sin(t/420)*2);ctx.rotate(fish.tilt);ctx.drawImage(fishImg,-w/2,-h/2,w,h);ctx.restore()}
 function draw(t){
- ctx.clearRect(0,0,W,H);const fy=floorY();
- ctx.fillStyle=C.sand;ctx.beginPath();ctx.moveTo(0,fy+4);for(let x=0;x<=W;x+=40)ctx.lineTo(x,fy+2+Math.sin(x*.05+1)*3);ctx.lineTo(W,H);ctx.lineTo(0,H);ctx.fill();
- ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=1.4;
- for(const b of bubbles){ctx.globalAlpha=clamp(b.y/H*1.4,0,1);ctx.beginPath();ctx.arc(b.x+Math.sin(b.y/20)*3,b.y,b.r,0,7);ctx.stroke()}
- ctx.globalAlpha=1;
- for(const e of fx){const k=Math.min(1,(t-e.t)/500);ctx.globalAlpha=1-k;ctx.strokeStyle=e.c;ctx.lineWidth=3;ctx.beginPath();ctx.arc(e.x,e.y,8+k*30,0,7);ctx.stroke();for(let i=0;i<6;i++){const a=i/6*Math.PI*2;ctx.beginPath();ctx.moveTo(e.x+Math.cos(a)*(12+k*20),e.y+Math.sin(a)*(12+k*20));ctx.lineTo(e.x+Math.cos(a)*(20+k*30),e.y+Math.sin(a)*(20+k*30));ctx.stroke()}}
- ctx.globalAlpha=1;
- drawFish(R,t);drawFish(P,t)}
-function bub(dt){if(Math.random()<dt*2)bubbles.push({x:Math.random()*W,y:H-18,r:1.5+Math.random()*3,v:30+Math.random()*40});for(const b of bubbles)b.y-=b.v*dt;bubbles=bubbles.filter(b=>b.y>-10)}
+ if(!W)return;bg(t);
+ for(const o of items){if(o.k==="rock")rock(o);else if(o.k==="hook")hook(o,t);else if(o.k==="jelly")jelly(o,t);else if(o.k==="pearl")pearl(o,t);else bug(o,t)}
+ for(const p of pops){const k=Math.min(1,(t-p.t)/500);ctx.globalAlpha=1-k;ctx.fillStyle=p.c;ctx.font="800 16px Rubik,system-ui,sans-serif";ctx.textAlign="center";ctx.fillText(p.s,p.x,p.y-k*24)}
+ ctx.globalAlpha=1;ctx.textAlign="start";
+ drawFish(t);
+ if(mode==="play"&&banner>0){const a=Math.min(1,banner,(2.2-banner)*3);ctx.globalAlpha=Math.max(0,a);const txt=T("Tahap "+(stage+1)+": "+STAGES[stage].name);
+  ctx.font="800 "+(W<520?20:26)+"px Rubik,system-ui,sans-serif";const tw=ctx.measureText(txt).width;
+  ctx.fillStyle="#fffaf0";ctx.strokeStyle="#2b1d14";ctx.lineWidth=3;const bx=W/2-tw/2-20,by=H*.12;ctx.beginPath();ctx.roundRect(bx,by,tw+40,46,23);ctx.fill();ctx.stroke();
+  ctx.fillStyle="#2b1d14";ctx.textBaseline="middle";ctx.fillText(txt,bx+20,by+24);ctx.textBaseline="alphabetic";ctx.globalAlpha=1}
+ if(mode==="play"){const S=STAGES[stage],p=Math.min(1,sDist/S.len);ctx.fillStyle="rgba(43,29,20,.18)";ctx.fillRect(12,12,W-24,6);ctx.fillStyle="#d9622b";ctx.fillRect(12,12,(W-24)*((stage+p)/STAGES.length),6)}
+}
+
+/* ---------- update ---------- */
+function bubblesTick(dt){if(Math.random()<dt*2)bubbles.push({x:Math.random()*W,y:H-30,r:1.5+Math.random()*3,v:30+Math.random()*40});for(const b of bubbles){b.y-=b.v*dt;b.x-=(mode==="play"?STAGES[stage].speed*.15:8)*dt}bubbles=bubbles.filter(b=>b.y>-10)}
+function moveFish(dt){const w=fw();fish.ty=Math.max(w*.3,Math.min(floorY()-w*.28,fish.ty));fish.tx=Math.max(w*.5,Math.min(W*.6,fish.tx));
+ const dy=fish.ty-fish.y,dx=fish.tx-fish.x,sp=dashT>0?620:380,d=Math.hypot(dx,dy);if(d>1){const st=Math.min(d,sp*dt);fish.x+=dx/d*st;fish.y+=dy/d*st}
+ const want=Math.max(-.4,Math.min(.4,dy/120));fish.tilt+=(want-fish.tilt)*Math.min(1,dt*6)}
+function hitTest(){
+ const w=fw(),fx=fish.x+w*.08,fy=fish.y,fr=w*.2,F=floorY();
+ for(const o of items){
+  if(o.done)continue;
+  if(o.k==="pearl"){if(Math.hypot(o.x-fx,o.y-fy)<fr+o.r+4){o.done=true;score+=10;pops.push({x:o.x,y:o.y,t:last,s:"+10",c:"#c9a24a"})}continue}
+  if(o.k==="bug"){if(Math.hypot(o.x-fx,(o.cy??o.y)-fy)<fr+o.r+4){o.done=true;score+=25;pops.push({x:o.x,y:o.cy??o.y,t:last,s:"+25",c:"#d9622b"})}continue}
+  if(inv>0||dashT>0)continue;
+  let hit=false;
+  if(o.k==="rock"){const ex=(fx-o.x)/(o.w/2+fr*.7),ey=(fy-F)/(o.h+fr*.7);hit=fy<F&&ex*ex+ey*ey<1}
+  else if(o.k==="hook"){const hx=o.hx??o.x;hit=(Math.abs(fx-hx)<fr*.6&&fy<o.y)||Math.hypot(fx-(hx-4),fy-(o.y+6))<fr+10}
+  else if(o.k==="jelly"){hit=Math.hypot(fx-o.x,fy-(o.y+o.r*.4))<fr+o.r*.95}
+  if(hit){lives--;inv=1.4;pops.push({x:fish.x,y:fish.y-30,t:last,s:"-♥",c:"#b3261e"});hud();if(lives<=0)return end(false)}
+ }
+ items=items.filter(o=>!o.done);
+}
 function tick(t){
- const dt=Math.min(.05,(t-last)/1000);last=t;const el=(t-t0)/1000;$("dT").textContent=Math.floor(el);
- const ag=ai(dt);steer(P,dt,250);steer(R,dt,210*ag);if(R.dash<=0)R.face=P.x>R.x?1:-1;
- hit(P,R,t);hit(R,P,t);bub(dt);fx=fx.filter(e=>t-e.t<500);draw(t);
- if(R.hp<=0)return end(true,el);if(P.hp<=0)return end(false,el);
- raf=requestAnimationFrame(tick)}
-let seen=true,idleRaf=0,idleLast=0;new IntersectionObserver(es=>{seen=es[0].isIntersecting}).observe(board);
+ const dt=Math.min(.05,(t-last)/1000);last=t;const S=STAGES[stage],v=S.speed*(dashT>0?1.6:1);
+ scroll+=v*dt;dist+=v*dt;sDist+=v*dt;banner=Math.max(0,banner-dt);inv=Math.max(0,inv-dt);dashT=Math.max(0,dashT-dt);dashCd=Math.max(0,dashCd-dt);
+ for(const o of items){o.x-=v*dt;if(o.k==="bug")o.x-=40*dt}
+ items=items.filter(o=>o.x>-160);
+ if(sDist<S.len-300){if(sDist>=nextHaz){spawnHazard();nextHaz=sDist+rnd(S.gap[0],S.gap[1])}if(sDist>=nextPick){spawnPick();nextPick=sDist+rnd(260,460)}}
+ moveFish(dt);bubblesTick(dt);hitTest();
+ if(!running)return;
+ if(sDist>=S.len){score+=100;pops.push({x:W/2,y:H*.35,t,s:"+100",c:"#2b1d14"});
+  if(stage===STAGES.length-1){draw(t);return end(true)}
+  stage++;sDist=0;nextHaz=300;nextPick=120;banner=2.2}
+ hud();draw(t);raf=requestAnimationFrame(tick)}
+
+/* ---------- idle ---------- */
+let idleRaf=0,idleLast=0,seen=true;new IntersectionObserver(es=>{seen=es[0].isIntersecting}).observe(board);
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-function idle(t){if(running)return;const dt=Math.min(.05,(t-(idleLast||t))/1000);idleLast=t;if(seen){
- P.tx=W*.28+Math.sin(t/1900)*W*.12;P.ty=H*.5+Math.sin(t/1300)*H*.15;R.tx=W*.72+Math.sin(t/2100+2)*W*.12;R.ty=H*.45+Math.sin(t/1500+1)*H*.15;
- steer(P,dt,120);steer(R,dt,120);P.face=1;R.face=-1;bub(dt);draw(t)}idleRaf=requestAnimationFrame(idle)}
+function idle(t){if(running)return;if(!seen){idleLast=t;idleRaf=requestAnimationFrame(idle);return}const dt=Math.min(.05,(t-(idleLast||t))/1000);idleLast=t;
+ scroll+=40*dt;fish.tx=W*.3+Math.sin(t/2600)*W*.08;fish.ty=H*.42+Math.sin(t/1500)*H*.1;moveFish(dt);bubblesTick(dt);draw(t);idleRaf=requestAnimationFrame(idle)}
 if(!reduce)idleRaf=requestAnimationFrame(idle);
-function start(){col();place();for(const f of[P,R]){f.hp=HP;f.dash=f.inv=f.wind=f.kx=f.ky=0;f.tilt=0}P.cd=0;R.cd=1.6;R.orbit=0;fx=[];hud();
- running=true;board.classList.add("play");cancelAnimationFrame(idleRaf);over.hidden=true;t0=last=performance.now();raf=requestAnimationFrame(tick)}
-function end(win,el){
- running=false;board.classList.remove("play");cancelAnimationFrame(raf);
- let rec=false;if(win&&(!best||el<best)){best=el;rec=true;$("dB").textContent=fmt(best);try{localStorage.setItem("duelBest",best)}catch(e){}}
- msg.textContent=win?`Menang dalam ${fmt(el)}.`:"Kalah. Cupang biru lebih gesit.";
- sub.textContent=win?(rec?"Rekor tercepat baru. Cupangmu juara akuarium.":"Cupangmu juara. Bisa lebih cepat?"):"Tunggu dia menyeruduk, menghindar, lalu balas dari samping.";
- go.textContent=win?"Tanding lagi":"Balas dendam";over.hidden=false;go.focus({preventScroll:true});
- idleLast=0;if(!reduce)idleRaf=requestAnimationFrame(idle)}
-const aim=e=>{const r=cv.getBoundingClientRect();P.tx=e.clientX-r.left;P.ty=e.clientY-r.top};
+
+/* ---------- flow ---------- */
+function start(){stage=0;dist=0;sDist=0;score=0;lives=HEARTS;items=[];pops=[];nextHaz=500;nextPick=150;banner=2.2;inv=0;dashT=0;dashCd=0;
+ mode="play";running=true;hud();board.classList.add("play");cancelAnimationFrame(idleRaf);over.hidden=true;fish.tx=W*.28;fish.ty=fish.y;last=performance.now();raf=requestAnimationFrame(tick)}
+function end(win){
+ running=false;mode="idle";board.classList.remove("play");cancelAnimationFrame(raf);
+ if(win)score+=lives*100;
+ let rec=false;if(score>best){best=score;rec=true;try{localStorage.setItem("advBest",best)}catch(e){}}
+ hud();items=[];
+ msg.textContent=T(win?`Sampai di laut lepas! Skor ${score}.`:`Tersangkut di tahap ${stage+1}. Skor ${score}.`);
+ sub.textContent=T(rec?"Rekor baru. Bisa lebih tinggi lagi?":win?"Petualangan selesai. Coba kumpulkan lebih banyak mutiara?":"Klik atau tap untuk dash: cupang kebal sebentar dan bisa menembus rintangan.");
+ go.textContent=T("Main lagi");over.hidden=false;go.focus({preventScroll:true});
+ idleLast=0;if(!reduce)idleRaf=requestAnimationFrame(idle);else draw(performance.now())}
+function pause(){if(!running)return;running=false;mode="idle";board.classList.remove("play");cancelAnimationFrame(raf);items=[];hud();
+ msg.textContent=T("Petualangan dijeda.");sub.textContent=T("Mulai lagi kapan saja.");go.textContent=T("Main lagi");over.hidden=false;idleLast=0;if(!reduce)idleRaf=requestAnimationFrame(idle)}
+const aim=e=>{const r=cv.getBoundingClientRect();fish.ty=e.clientY-r.top;fish.tx=Math.min(e.clientX-r.left,W*.6)};
+const dash=()=>{if(!running||dashCd>0)return;dashT=.45;dashCd=1.1};
 cv.addEventListener("pointermove",e=>{if(running)aim(e)});
-cv.addEventListener("pointerdown",e=>{if(!running)return;aim(e);if(P.cd<=0){dashTo(P,P.tx,P.ty,720,.26);P.cd=.8}});
+cv.addEventListener("pointerdown",e=>{if(!running)return;aim(e);dash()});
+document.addEventListener("keydown",e=>{if(!running)return;const k=e.key;
+ if(k==="ArrowUp"||k==="w"){fish.ty-=60;e.preventDefault()}else if(k==="ArrowDown"||k==="s"){fish.ty+=60;e.preventDefault()}
+ else if(k==="ArrowLeft"||k==="a"){fish.tx-=60;e.preventDefault()}else if(k==="ArrowRight"||k==="d"){fish.tx+=60;e.preventDefault()}
+ else if(k===" "){dash();e.preventDefault()}});
 go.addEventListener("click",start);
-const pause=()=>{if(running){running=false;board.classList.remove("play");cancelAnimationFrame(raf);msg.textContent="Pertandingan dijeda.";sub.textContent="Mulai lagi kapan saja.";go.textContent="Lawan";over.hidden=false;idleLast=0;if(!reduce)idleRaf=requestAnimationFrame(idle)}};
 document.addEventListener("visibilitychange",()=>{if(document.hidden)pause()});
-document.addEventListener("gamepause",pause);
-}
-</script>
-<script>
-{
-const tabs=[...document.querySelectorAll(".picker [role=tab]")];
-const show=g=>{document.dispatchEvent(new Event("gamepause"));for(const t of tabs){const on=t.dataset.g===g;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;document.getElementById("g-"+t.dataset.g).hidden=!on}try{localStorage.setItem("gamePick",g)}catch(e){}};
-tabs.forEach((t,i)=>{t.addEventListener("click",()=>show(t.dataset.g));t.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){const n=tabs[(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length];show(n.dataset.g);n.focus()}})});
-let pick="bug";try{pick=localStorage.getItem("gamePick")||"bug"}catch(e){}
-if(location.hash==="#adu")pick="adu";
-show(pick==="adu"?"adu":"bug");
 }
 </script>
 <script>
