@@ -34,6 +34,10 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .sea{position:relative;overflow:hidden;background:var(--bg);padding:0 max(5vw,16px) 150px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0 14px;border-bottom:3px solid var(--ink)}
 .top b{font-weight:800}
+.lang{display:flex;border:3px solid var(--ink);border-radius:999px;overflow:hidden;box-shadow:3px 3px 0 var(--mustard);flex:none}
+.lang button{font:inherit;font-weight:800;font-size:13px;letter-spacing:.04em;padding:5px 11px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lang button:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
 .top nav{display:flex;gap:20px;flex-wrap:wrap}
 .top nav a{text-decoration:none;font-weight:500}
 .top nav a:hover{color:var(--acc)}
@@ -156,6 +160,45 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
 </style>
 </head>
 <body>
+<script>
+(()=>{
+const D={"Proyek": "Projects", "Kerja": "Work", "Tulisan": "Writing", "Main": "Play", "Kontak": "Contact", "Mobile engineer, dan CPO di SMKarier. Tinggal di Karawang.": "Mobile engineer and CPO at SMKarier. Based in Karawang, Indonesia.", "Saya bikin aplikasi Android sejak 2019, dan beberapa tahun terakhir lebih banyak di Flutter. Sekarang saya mengerjakan app klien di Akar Inti Teknologi, sekaligus memegang produk dan app mobile di SMKarier.": "I've been building Android apps since 2019, and in the last few years mostly with Flutter. Right now I work on client apps at Akar Inti Teknologi, and I also lead the product and the mobile app at SMKarier.", "sejak 2019": "since 2019", "kerja utama": "daily driver", "rilis": "releases", "awal karier": "early career", "Platform rekrutmen vokasi. Perusahaan memasang lowongan dan menerima pelamar lulusan SMK yang sudah diurutkan dengan skor kecocokan. BKK sekolah menyalurkan lowongan ke alumni dan memantau status kerja mereka. Pencari kerja melamar dan berlatih lewat web dan app Android. Saya memegang produknya dan membangun app mobile-nya.": "A vocational recruitment platform. Companies post jobs and receive applicants from vocational high schools, already ranked by a match score. School career centers pass jobs on to their alumni and keep track of where they work. Job seekers apply and practice through the web and the Android app. I lead the product and build the mobile app.", "Flutter · 2025 sampai sekarang · smkarier.co.id": "Flutter · 2025 to present · smkarier.co.id", "App Android untuk melaporkan pencemaran lingkungan ke pihak berwenang. App pertama yang saya bikin sendiri.": "An Android app for reporting environmental pollution to the authorities. The first app I built on my own.", "Android · 2018 · proyek pribadi": "Android · 2018 · personal project", "Sekarang": "Now", "SMKarier adalah platform rekrutmen vokasi yang menyambungkan HR perusahaan, BKK sekolah, dan lulusan SMK dalam satu jalur, dari lowongan dipasang sampai pelamar diterima. Saya menentukan apa yang dibangun dan urutannya, menjaga kualitas produknya, dan membangun sendiri app mobile-nya dengan Flutter.": "SMKarier is a vocational recruitment platform that connects company HR teams, school career centers, and vocational graduates in one flow, from the moment a job is posted until someone is hired. I decide what gets built and in what order, keep the product quality up, and build the mobile app myself in Flutter.", "App Flutter dan Kotlin untuk klien di perbankan, asuransi, dan retail. Kebanyakan pekerjaannya revamp UI dan arsitektur app yang sudah jalan, ditambah fitur native seperti liveness detection dan login biometrik.": "Flutter and Kotlin apps for clients in banking, insurance, and retail. Most of the work is revamping the UI and architecture of apps already in production, plus native features like liveness detection and biometric login.", "Proyeknya antara lain beberapa app mobile banking dan app layanan jaminan sosial. Di salah satu app perbankan (Okt 2024 sampai Mar 2025) saya menjadi PIC proyek mobile. Sekarang saya sedang memegang app retail F&B.": "Projects include several mobile banking apps and a social security services app. On one of the banking apps (Oct 2024 to Mar 2025) I was the mobile project lead. Right now I'm on a food and beverage retail app.", "CODE.ID, Software Engineer (Android)": "CODE.ID, Software Engineer (Android)", "App kasir restoran (POS) dan program rewards. Di sini saya banyak belajar Clean Architecture dan cara merawat codebase bareng tim.": "A restaurant point-of-sale app and a rewards program. This is where I learned a lot about Clean Architecture and keeping a codebase healthy as a team.", "Kerja pertama saya. App klien untuk rewards, berita, kesehatan, dan telemedisin. App telemedisinnya saya bangun dari nol sampai rilis. Di sini juga pertama kali saya pakai Flutter.": "My first job. Client apps for rewards, news, health, and telemedicine. I built the telemedicine app from scratch to release. It's also where I first used Flutter.", "Proyek pribadi": "Personal project", "Main sebentar": "Take a break", "Tangkap bug": "Catch the bugs", "Adu cupang": "Betta duel", "Bug berjatuhan ke akuarium. Arahkan robot cupang dengan mouse atau jari untuk memakannya sebelum sampai ke dasar. 30 detik, makin lama makin cepat.": "Bugs are falling into the tank. Steer the robot betta with your mouse or finger and eat them before they hit the bottom. 30 seconds, and it keeps getting faster.", "Waktu": "Time", "Dimakan": "Eaten", "Lolos": "Missed", "Terbaik": "Best", "Kamu": "You", "Lawan": "Fight", "Tercepat": "Fastest", "Robot cupang lagi lapar.": "The robot betta is hungry.", "Gerakkan mouse atau geser jari di akuarium, cupang akan mengejar.": "Move your mouse or drag your finger in the tank and the betta will follow.", "Mulai": "Start", "Robot cupangmu (sirip koral) lawan robot cupang biru. Gerakkan mouse atau jari untuk berenang, klik atau tap untuk menyeruduk. Lima kali kena, kalah.": "Your robot betta (coral fins) against the blue robot betta. Move your mouse or finger to swim, click or tap to charge. Five hits and you lose.", "Cupang biru menantang.": "The blue betta wants a fight.", "Saat lawan berhenti dan bergetar, dia mau menyeruduk. Menghindar, lalu balas dari samping.": "When it stops and shakes, it's about to charge. Dodge, then hit back from the side.", "Cerita harian saya ada di Instagram ":"Day-to-day stories on Instagram at ","Paling cepat lewat email atau": "Email is the quickest way to reach me, or", "Cerita harian saya ada di Instagram": "Day-to-day stories on Instagram at", "Musuh": "Rival", "Jaka Supriyanto,": "Jaka Supriyanto,", "Main lagi": "Play again", "Tanding lagi": "Rematch", "Balas dendam": "Revenge", "Pertandingan dijeda.": "Match paused.", "Mulai lagi kapan saja.": "Start again whenever you like.", "Kalah. Cupang biru lebih gesit.": "You lost. The blue betta was quicker.", "Rilis bersih, cupang kenyang.": "Clean release, happy betta.", "Cupang masih lapar. Coba lagi?": "The betta is still hungry. Try again?", "Rekor baru. Rilis bersih, cupang kenyang.": "New record. Clean release, happy betta.", "Rekor baru. Cupang masih lapar. Coba lagi?": "New record. The betta is still hungry. Try again?", "Rekor tercepat baru. Cupangmu juara akuarium.": "New fastest time. Your betta rules the tank.", "Cupangmu juara. Bisa lebih cepat?": "Your betta won. Can you do it faster?", "Tunggu dia menyeruduk, menghindar, lalu balas dari samping.": "Wait for it to charge, dodge, then hit back from the side.", "Dasar akuarium = rilis ke produksi": "Tank floor = shipped to production", "Robot ikan cupang berenang": "Robot betta fish swimming", "Pilih game": "Choose a game", "Akuarium game: robot cupang memakan bug": "Game tank: robot betta eating bugs", "Akuarium adu cupang: cupang koral melawan cupang biru": "Betta duel tank: coral betta against blue betta", "Logo PostLing": "PostLing logo", "Logo SMKarier": "SMKarier logo"};
+const R={};for(const k in D)R[D[k]]=k;
+const P=[
+ [/^(\d+) bug dimakan, (\d+) lolos ke produksi\.$/,"$1 bugs eaten, $2 reached production.",/^(\d+) bugs eaten, (\d+) reached production\.$/,"$1 bug dimakan, $2 lolos ke produksi."],
+ [/^Menang dalam (\d+),(\d) dtk\.$/,"You won in $1.$2 s.",/^You won in (\d+)\.(\d) s\.$/,"Menang dalam $1,$2 dtk."],
+ [/^(\d+),(\d) dtk$/,"$1.$2 s",/^(\d+)\.(\d) s$/,"$1,$2 dtk"]
+];
+const MON={Jan:"Jan",Feb:"Feb",Mar:"Mar",Apr:"Apr",Mei:"May",Jun:"Jun",Jul:"Jul",Agu:"Aug",Sep:"Sep",Okt:"Oct",Nov:"Nov",Des:"Dec"};
+const RMON={};for(const k in MON)RMON[MON[k]]=k;
+const when=(t,en)=>{
+ if(en){if(!/sampai/.test(t))return null;return t.replace(/\b(Mei|Agu|Okt|Des)\b/g,m=>MON[m]).replace("sampai sekarang","to present").replace("sampai","to")}
+ if(!/ to /.test(t)||!/^[A-Z][a-z]{2} \d{4} to/.test(t))return null;return t.replace(/\b(May|Aug|Oct|Dec)\b/g,m=>RMON[m]).replace("to present","sampai sekarang").replace(" to "," sampai ")};
+const tr=(t,en)=>{const m=t.match(/^(\s*)([\s\S]*?)(\s*)$/),core=m[2];if(!core)return t;
+ let out=en?D[core]:R[core];
+ if(out==null)for(const p of P){const re=en?p[0]:p[2];if(re.test(core)){out=core.replace(re,en?p[1]:p[3]);break}}
+ if(out==null)out=when(core,en);
+ return out==null?t:m[1]+out+m[3]};
+let lang="id";
+try{lang=localStorage.getItem("lang")||""}catch(e){}
+const q=new URLSearchParams(location.search).get("lang");if(q==="en"||q==="id")lang=q;
+if(lang!=="en"&&lang!=="id")lang=/^id\b|^ms\b/i.test(navigator.language||"id")?"id":"en";
+window.T=s=>tr(s,lang==="en");
+const apply=root=>{const en=lang==="en";
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentNode.closest("script,style")?2:1});
+ let n;while(n=w.nextNode()){const v=tr(n.nodeValue,en);if(v!==n.nodeValue)n.nodeValue=v}
+ for(const el of root.querySelectorAll("[aria-label],[alt]"))for(const a of["aria-label","alt"])if(el.hasAttribute(a)){const v=tr(el.getAttribute(a),en);if(v!==el.getAttribute(a))el.setAttribute(a,v)}};
+const set=l=>{lang=l;document.documentElement.lang=l;try{localStorage.setItem("lang",l)}catch(e){}
+ apply(document.body);
+ for(const b of document.querySelectorAll(".lang button"))b.setAttribute("aria-pressed",b.dataset.l===l);
+ document.dispatchEvent(new Event("langchange"))};
+window.setLang=set;
+const start=()=>{for(const b of document.querySelectorAll(".lang button"))b.addEventListener("click",()=>set(b.dataset.l));set(lang);
+ new MutationObserver(ms=>{if(lang!=="en")return;for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===3){const v=tr(n.nodeValue,true);if(v!==n.nodeValue)n.nodeValue=v}else if(n.nodeType===1&&!n.closest("script"))apply(n)}}).observe(document.body,{childList:true,subtree:true})};
+document.readyState==="loading"?document.addEventListener("DOMContentLoaded",start):start();
+})();
+</script>
+
 <template id="bettaTpl">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
  <defs>
@@ -185,6 +228,7 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
   <header class="top">
    <b>Jaka Supriyanto</b>
    <nav><a href="#proyek">Proyek</a><a href="#kerja">Kerja</a><a href="#tulisan">Tulisan</a><a href="#main">Main</a><a href="#kontak">Kontak</a></nav>
+   <div class="lang" role="group" aria-label="Bahasa / Language"><button type="button" data-l="id" aria-pressed="true">ID</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
   </header>
   <div class="hero">
    <div class="text">
@@ -194,6 +238,7 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
     <div class="links">
     <a href="mailto:jakaanz@gmail.com">jakaanz@gmail.com</a>
     <a href="https://www.linkedin.com/in/jaka-supriyanto/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.instagram.com/jayto_aksara/" target="_blank" rel="noopener">Instagram</a>
    </div>
    </div>
    <div class="stage" aria-label="Robot ikan cupang berenang">
@@ -251,14 +296,6 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
     <div class="plogo wide"><img src="smkarier-logo.svg" alt="Logo SMKarier" onerror="this.replaceWith(document.createTextNode('SMKarier'))"></div>
     <div><h3>SMKarier</h3><p>Platform rekrutmen vokasi. Perusahaan memasang lowongan dan menerima pelamar lulusan SMK yang sudah diurutkan dengan skor kecocokan. BKK sekolah menyalurkan lowongan ke alumni dan memantau status kerja mereka. Pencari kerja melamar dan berlatih lewat web dan app Android. Saya memegang produknya dan membangun app mobile-nya.</p><div class="meta">Flutter · 2025 sampai sekarang · smkarier.co.id</div></div>
    </a>
-   <div class="proj">
-    <div class="plogo" style="background:#1f6f6b"><svg viewBox="0 0 76 76" aria-label="Logo PostLing" role="img">
-     <path d="M38 12c-11 0-20 8.6-20 19.6C18 46 38 64 38 64s20-18 20-32.4C58 20.6 49 12 38 12z" fill="#f6ecd8"/>
-     <path d="M38 22c7 0 11 4.5 11 10.5C49 41 41 44 34 42.5c-1.5 3-2.6 5.5-3.2 8l-3-1c.8-3 2-5.8 3.6-8.6C28.6 37 28 33 30 29c1.7-3.6 4.6-7 8-7z" fill="#e8a93a"/>
-     <path d="M34 42.5c2.4-5 6-9.6 10-13" stroke="#1f6f6b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-    </svg></div>
-    <div><h3>PostLing</h3><p>App Android untuk melaporkan pencemaran lingkungan ke pihak berwenang. App pertama yang saya bikin sendiri.</p><div class="meta">Android · 2018 · proyek pribadi</div></div>
-   </div>
   </div>
  </section>
 
@@ -305,15 +342,6 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
     <p class="used">Kotlin, Java, Flutter, MVP, Retrofit, Realm, Agora, Google Play Billing</p>
    </div>
   </div>
-
-  <div class="row">
-   <div class="yr">2018</div>
-   <div>
-    <h3>PostLing</h3>
-    <div class="when">Proyek pribadi</div>
-    <p>App Android untuk melaporkan pencemaran lingkungan ke pihak berwenang. App pertama yang saya bikin sendiri.</p>
-   </div>
-  </div>
  </section>
 
  <section id="tulisan" class="writing">
@@ -347,7 +375,7 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
   <div id="g-adu" role="tabpanel" aria-labelledby="tab-adu" hidden>
   <div class="ghead">
    <p>Robot cupangmu (sirip koral) lawan robot cupang biru. Gerakkan mouse atau jari untuk berenang, klik atau tap untuk menyeruduk. Lima kali kena, kalah.</p>
-   <div class="stats"><span>Waktu <b id="dT">0</b></span><span>Kamu <b id="dP">5</b></span><span>Lawan <b id="dR">5</b></span><span>Tercepat <b id="dB">–</b></span></div>
+   <div class="stats"><span>Waktu <b id="dT">0</b></span><span>Kamu <b id="dP">5</b></span><span>Musuh <b id="dR">5</b></span><span>Tercepat <b id="dB">–</b></span></div>
   </div>
   <div class="board" id="duel">
    <canvas id="dcv" aria-label="Akuarium adu cupang: cupang koral melawan cupang biru"></canvas>
@@ -367,6 +395,7 @@ footer{font-size:14px;padding:28px 0 0;margin-top:40px;border-top:2px dashed rgb
   <h2>Kontak</h2>
   <p class="contact">jakaanz@gmail.com</p>
   <p class="used">Paling cepat lewat email atau <a href="https://www.linkedin.com/in/jaka-supriyanto/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+  <p class="used">Cerita harian saya ada di Instagram <a href="https://www.instagram.com/jayto_aksara/" target="_blank" rel="noopener">@jayto_aksara</a>.</p>
  </section>
  <footer>Jaka Supriyanto, <span id="yr">2026</span></footer>
 </div></div>
@@ -413,7 +442,7 @@ function draw(t){
  const fy=floorY();
  ctx.fillStyle=C.sand;ctx.beginPath();ctx.moveTo(0,fy+6);for(let x=0;x<=W;x+=40)ctx.lineTo(x,fy+4+Math.sin(x*.05)*3);ctx.lineTo(W,H);ctx.lineTo(0,H);ctx.fill();
  ctx.fillStyle=C.acc;ctx.fillRect(0,fy,W,2);
- ctx.font="600 13px Rubik,system-ui,sans-serif";ctx.fillStyle=C.acc;ctx.textBaseline="top";ctx.fillText("Dasar akuarium = rilis ke produksi",12,fy+8);
+ ctx.font="600 13px Rubik,system-ui,sans-serif";ctx.fillStyle=C.acc;ctx.textBaseline="top";ctx.fillText(T("Dasar akuarium = rilis ke produksi"),12,fy+8);
  ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=1.4;
  for(const b of bubbles){ctx.globalAlpha=Math.max(0,Math.min(1,b.y/H*1.4));ctx.beginPath();ctx.arc(b.x+Math.sin(b.y/20)*3,b.y,b.r,0,7);ctx.stroke()}
  ctx.globalAlpha=1;
@@ -452,8 +481,8 @@ function start(){C=col();bugs=[];pops=[];score=0;lost=0;$("gS").textContent=0;$(
 function end(){
  running=false;board.classList.remove("play");cancelAnimationFrame(raf);bugs=[];pops=[];
  let note="";if(score>best){best=score;$("gB").textContent=best;note="Rekor baru. ";try{localStorage.setItem("bugBest2",best)}catch(e){}}
- msg.textContent=`${score} bug dimakan, ${lost} lolos ke produksi.`;
- sub.textContent=note+(lost===0&&score>0?"Rilis bersih, cupang kenyang.":"Cupang masih lapar. Coba lagi?");
+ msg.textContent=T(`${score} bug dimakan, ${lost} lolos ke produksi.`);
+ sub.textContent=T(note+(lost===0&&score>0?"Rilis bersih, cupang kenyang.":"Cupang masih lapar. Coba lagi?"));
  go.textContent="Main lagi";over.hidden=false;go.focus({preventScroll:true});
  idleLast=0;if(!reduce)idleRaf=requestAnimationFrame(idle)}
 const aim=e=>{if(!running)return;const r=cv.getBoundingClientRect();fish.tx=e.clientX-r.left;fish.ty=e.clientY-r.top};
